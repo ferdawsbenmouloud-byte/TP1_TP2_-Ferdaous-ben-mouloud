@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <div style="text-align: center;">
+    <img src="img.1.jpeg"><br>
+    </div>
+    <b2><img src="img.2.jpeg"></b2>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        .year { text-align: right; font-size: 14px; font-weight: bold; margin-bottom: 5px; }
+        .title { text-align: center; font-weight: bold; margin: 20px 0; font-size: 18px; }
+        
+        table { width: 100%; border-collapse: collapse; font-size: 13px; }
+        th, td { border: 1px solid #000; padding: 8px; vertical-align: top; text-align: center; }
+        th { background: #eeeeee; }
+        .day { font-weight: bold; background: #f9f9f9; width: 80px; vertical-align: middle; }
+        
+        a { color: blue; text-decoration: underline; display: block; margin-top: 2px; }
+        
+        .red { color: red; font-weight: bold; display: block; margin: 4px 0; }
+        .subject { font-weight: bold; display: block; }
+    </style>
+</head>
+<body>
+
+    <div class="year">Année Universitaire 2025-2026</div>
+    <div class="title">Emploi du Temps « Provisoire » – IAIL-S2</div>
+    <table>
+        <thead>
+            <tr>
+                <th></th>
+                <th>9h à 10h30</th>
+                <th>10h30 à 12h</th>
+                <th>12h15 à 13h45</th>
+                <th>13h45 à 15h15</th>
+                <th>15h30 à 17h</th>
+                <th>17h à 18h30</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td class="day">Lundi</td>
+                <td>
+                    <span class="subject">Programmation Python 2</span>
+                    <a href="message_prof.html">Prof M. Laraqui</a>
+                    Cours - Amphi A
+                </td>
+                <td>
+                    <span class="subject">Algorithmes Et Prog C2</span>
+                    <a href="message_prof.html">Prof H. Oudani</a>
+                    Cours - Amphi A
+                </td>
+                <td></td>
+                <td>
+                    <span class="subject">Algorithmes Et Prog C2</span>
+                    <span class="red">Td/Tp Grp1 - Salle P2</span>
+                    <a href="message_prof.html">Prof H. Oudani</a>
+                </td>
+                <td>
+                    <span class="subject">Programmation Python 2</span>
+                    <span class="red">Td/Tp Grp3 - Salle P2</span>
+                    <a href="message_prof.html">Prof A. Elouardi</a>
+                </td>
+                <td>
+                    <span class="subject">Programmation Python 2</span>
+                    <span class="red">Td/Tp Grp2 - Salle P2</span>
+                    <a href="message_prof.html">Prof A. Elouardi</a>
+                </td>
+            </tr>
+
+            <tr>
+                <td class="day">Mardi</td>
+                <td>
+                    <span class="subject">Programmation Python 2</span>
+                    <span class="red">Td/Tp Grp1 - Salle P2</span>
+                    <a href="message_prof.html">Prof A. Elouardi</a>
+                </td>
+                <td></td>
+                <td>
+                    <span class="subject">Digital Skills & IA</span>
+                    Td/Tp - Amphi A
+                    <a href="message_prof.html">Prof A. Elouardi</a>
+                </td>
+                <td>
+                    <span class="subject">Digital Skills & IA</span>
+                    Cours - Amphi A
+                    <a href="message_prof.html">Prof A. Elouardi</a>
+                </td>
+                <td></td>
+                <td></td>
+            </tr>
+
+            <tr>
+                <td class="day">Mercredi</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>
+                    <span class="subject">Algorithmes Et Prog C2</span>
+                    <span class="red">Td/Tp Grp2 - Salle P2</span>
+                    <a href="message_prof.html">Prof H. Oudani</a>
+                </td>
+                <td>
+                    <span class="subject">Algèbre 2</span>
+                    TD - Amphi A
+                    <a href="message_prof.html">Prof I. Boutaayamo</a>
+                </td>
+                <td>
+                    <span class="subject">Analyse 2</span>
+                    TD - Amphi A
+                    <a href="message_prof.html">Prof A. Hadri</a>
+                </td>
+            </tr>
+
+            <tr>
+                <td class="day">Jeudi</td>
+                <td>
+                    <span class="subject">Traitement Du Signal</span>
+                    Cours - Amphi A
+                    <a href="message_prof.html">Prof H. Azzahhafi</a>
+                </td>
+                <td>
+                    <span class="subject">Traitement Du Signal</span>
+                    TD - Amphi A
+                    <a href="message_prof.html">Prof H. Azzahhafi</a>
+                </td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+
+            <tr>
+                <td class="day">Vendredi</td>
+                <td>
+                    <span class="subject">Algèbre 2</span>
+                    Cours - Amphi C
+                    <a href="message_prof.html">Prof I. Boutaayamo</a>
+                </td>
+                <td>
+                    <span class="subject">Analyse 2</span>
+                    Cours - Amphi C
+                    <a href="message_prof.html">Prof A. Hadri</a>
+                </td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+
+            <tr>
+                <td class="day">Samedi</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>
+                    <span class="subject">Programmation Web 1</span>
+                    <span class="red">Td/Tp G2 - Salle P2</span>
+                    <a href="message_prof.html">Prof K. Omari</a>
+                </td>
+                <td>
+                    <span class="subject">Programmation Web 1</span>
+                    Cours - Salle P1
+                    <a href="message_prof.html">Prof K. Omari</a>
+                </td>
+                <td>
+                    <span class="subject">Programmation Web 1</span>
+                    <span class="red">Td/Tp G1 - Salle P2</span>
+                    <a href="message_prof.html">Prof K. Omari</a>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+
+</body>
+</html>
